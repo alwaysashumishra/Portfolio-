@@ -140,45 +140,6 @@
 }
 
 /* --------------------------------------------------------------------------
-   Navigation Hotspots (Over Left Amber & Right Crimson Glowing Pods)
-   -------------------------------------------------------------------------- */
-.gallery-nav-hotspot {
-  position: absolute;
-  top: 50%;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  z-index: 10;
-  outline: none;
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.gallery-nav-hotspot.prev {
-  left: 7.8%;
-  transform: translate(-50%, -50%);
-}
-
-.gallery-nav-hotspot.next {
-  right: 9.8%;
-  transform: translate(50%, -50%);
-}
-
-.gallery-nav-hotspot.prev:hover {
-  transform: translate(-50%, -50%) scale(1.15);
-}
-
-.gallery-nav-hotspot.next:hover {
-  transform: translate(50%, -50%) scale(1.15);
-}
-
-.gallery-nav-hotspot:active {
-  transform: scale(0.95);
-}
-
-/* --------------------------------------------------------------------------
    3D Carousel Stage Box
    -------------------------------------------------------------------------- */
 .carousel-stage-box {
@@ -195,7 +156,7 @@
    Dark Mode Customizations
    -------------------------------------------------------------------------- */
 body[data-theme="dark"] .gallery-orbital-art {
-  filter: drop-shadow(0 15px 45px rgba(255, 60, 40, 0.18));
+  display: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -229,11 +190,6 @@ body[data-theme="dark"] .gallery-orbital-art {
   .carousel-stage-box {
     height: 460px;
   }
-
-  .gallery-nav-hotspot {
-    width: 44px;
-    height: 44px;
-  }
 }
 
 @media (max-width: 600px) {
@@ -243,10 +199,5 @@ body[data-theme="dark"] .gallery-orbital-art {
 
   .carousel-stage-box {
     height: 420px;
-  }
-
-  .gallery-nav-hotspot {
-    width: 38px;
-    height: 38px;
   }
 }

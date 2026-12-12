@@ -141,12 +141,6 @@ const About = () => {
                 </div>
               </div>
 
-              {/* Status Badge */}
-              <div className="status-pill-badge">
-                <span className="pulsing-green-dot" />
-                <span className="status-text">Online • Available for Opportunities</span>
-              </div>
-
               {/* Profile Details from old website */}
               <div className="profile-meta-card">
                 <div className="meta-left">

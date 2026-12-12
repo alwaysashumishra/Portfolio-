@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React from "react";
 import CircularCarousel from "../CircularCarousel/CircularCarousel";
 import { FaInstagram } from "react-icons/fa";
 import { ArrowUpRight } from "lucide-react";
@@ -71,16 +71,6 @@ const instagramItems = [
 ];
 
 const PhotosGallery = () => {
-  const carouselRef = useRef(null);
-
-  const handlePrev = () => {
-    carouselRef.current?.stepLeft();
-  };
-
-  const handleNext = () => {
-    carouselRef.current?.stepRight();
-  };
-
   return (
     <section className="editorial-gallery-section" id="gallery">
       <div className="editorial-gallery-container">
@@ -120,25 +110,9 @@ const PhotosGallery = () => {
             draggable={false}
           />
 
-          {/* Interactive Navigation Hotspots over Left (Amber) & Right (Crimson) Pods */}
-          <button
-            type="button"
-            className="gallery-nav-hotspot prev"
-            onClick={handlePrev}
-            aria-label="Previous Photo"
-          />
-
-          <button
-            type="button"
-            className="gallery-nav-hotspot next"
-            onClick={handleNext}
-            aria-label="Next Photo"
-          />
-
           {/* 3D Circular Reel */}
           <div className="carousel-stage-box">
             <CircularCarousel
-              ref={carouselRef}
               items={instagramItems}
               preset="cylinder"
               intro="rise"

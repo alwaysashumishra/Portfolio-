@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./Components/Navbar/Navbar";
+import WaterRippleCursor from "./Components/WaterRippleCursor/WaterRippleCursor";
 import Home from "./Pages/Home/Home";
 import CourseDetail from "./Pages/CourseDetail";
 
@@ -24,6 +25,7 @@ const App = () => {
 
   return (
     <BrowserRouter>
+      <WaterRippleCursor theme={theme} />
       <Navbar theme={theme} toggleTheme={toggleTheme} />
 
       <Routes>
