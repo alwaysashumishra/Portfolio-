@@ -55,18 +55,18 @@ const instagramItems = [
     objectPosition: "center 20%",
   },
   {
-    src: "/photos/clean_workspace.jpg",
-    alt: "Developer Desk Setup",
-    title: "Craft & Code",
-    subtitle: "React Architecture",
-    objectPosition: "center center",
+    src: "/photos/ashu_building.jpg",
+    alt: "Ashutosh Mishra outdoor portrait",
+    title: "Evening Walks",
+    subtitle: "@alwaysashumishra",
+    objectPosition: "center 32%",
   },
   {
-    src: "/photos/hackathon_present.jpg",
-    alt: "Hackathon Presentation & Keynote",
-    title: "Tech Keynote",
-    subtitle: "AI & Modern Web",
-    objectPosition: "center 22%",
+    src: "/photos/ashu_jacket.jpg",
+    alt: "Ashutosh Mishra portrait",
+    title: "Evening Portrait",
+    subtitle: "@alwaysashumishra",
+    objectPosition: "center 20%",
   },
 ];
 
