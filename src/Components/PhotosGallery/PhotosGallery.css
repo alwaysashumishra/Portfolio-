@@ -78,7 +78,26 @@
   margin: 0;
 }
 
-/* Instagram Pill Button */
+/* Instagram Pill Buttons */
+.gallery-insta-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.insta-pro-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background-color: var(--accent-red);
+  color: #ffffff;
+  line-height: 1.4;
+}
+
 .gallery-insta-btn {
   display: inline-flex;
   align-items: center;
@@ -181,6 +200,10 @@ body[data-theme="dark"] .gallery-orbital-art {
   .gallery-insta-link-wrap {
     align-items: flex-start;
     text-align: left;
+  }
+
+  .gallery-insta-btns {
+    justify-content: flex-start;
   }
 
   .gallery-orbital-stage {

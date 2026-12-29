@@ -81,7 +81,7 @@ const roadmapNodes = [
     id: "node-4",
     step: "04",
     phase: "CURRENT HORIZON • PRODUCTION READY",
-    role: "Frontend Developer & UI Engineer",
+    role: "AI-Powered Developer & UI Engineer",
     company: "Full-Time Roles & Opportunities",
     type: "Open to Work",
     period: "2026 - Present",

@@ -106,13 +106,22 @@ const Footer = () => {
                 <FaLinkedin size={16} /> <span>LinkedIn</span>
               </a>
               <a
+                href="https://www.instagram.com/build_byashu/"
+                target="_blank"
+                rel="noreferrer"
+                className="social-pill"
+                aria-label="Instagram Professional Channel build_byashu"
+              >
+                <FaInstagram size={15} /> <span>@build_byashu (Pro)</span>
+              </a>
+              <a
                 href="https://www.instagram.com/alwaysashumishra/"
                 target="_blank"
                 rel="noreferrer"
                 className="social-pill"
-                aria-label="Instagram Profile"
+                aria-label="Instagram Personal Profile alwaysashumishra"
               >
-                <FaInstagram size={15} /> <span>Instagram</span>
+                <FaInstagram size={15} /> <span>@alwaysashumishra</span>
               </a>
               <a
                 href="mailto:ashutoshmmishra15@gmail.com"
@@ -140,7 +149,7 @@ const Footer = () => {
             © {new Date().getFullYear()} Ashutosh Mishra. All rights reserved.
           </span>
           <span className="footer-credit">
-            FRONTEND DEVELOPER & UI ENGINEER
+            AI-POWERED DEVELOPER & UI ENGINEER
           </span>
         </div>
       </div>

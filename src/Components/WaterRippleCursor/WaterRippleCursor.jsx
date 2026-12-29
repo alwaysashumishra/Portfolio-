@@ -128,13 +128,15 @@ void main() {
     float alpha = clamp(waveBand * 0.30 + specBroad * 0.28 + specSharp * 0.55, 0.0, 0.72);
     gl_FragColor = vec4(col, alpha);
   } else {
-    float trough = clamp(0.55 - diff * 0.95, 0.0, 1.0);
-    vec3 slateWater = vec3(0.05, 0.22, 0.34);
-    vec3 crimsonGlint = vec3(0.88, 0.16, 0.18);
-    vec3 troughCol = mix(slateWater, crimsonGlint, 0.20 * smoothstep(0.4, 1.05, slope));
-    vec3 col = mix(troughCol, vec3(0.96, 0.99, 1.0), clamp(specSharp * 1.35 + specBroad * 0.45, 0.0, 1.0));
+    // Light theme: fresh light blue sea-water ripples
+    float trough = clamp(0.55 - diff * 0.9, 0.0, 1.0);
+    vec3 deepLightBlue = vec3(0.22, 0.65, 0.94);
+    vec3 lightSeaBlue = vec3(0.45, 0.80, 0.98);
+    vec3 crestHighlight = vec3(0.76, 0.93, 1.0);
+    vec3 waterCol = mix(lightSeaBlue, deepLightBlue, trough * 0.68);
+    vec3 col = mix(waterCol, crestHighlight, clamp(specSharp * 0.85 + specBroad * 0.25, 0.0, 0.85));
 
-    float alpha = clamp(waveBand * (0.24 + trough * 0.22) + specSharp * 0.42, 0.0, 0.56);
+    float alpha = clamp(waveBand * (0.28 + trough * 0.18) + specSharp * 0.30, 0.0, 0.50);
     gl_FragColor = vec4(col, alpha);
   }
 }
@@ -164,7 +166,7 @@ function drawKoiFish(ctx, fish, isDark) {
     );
     ctx.fillStyle = isDark
       ? `rgba(140, 215, 255, ${(0.18 * shadowFade).toFixed(3)})`
-      : `rgba(15, 40, 62, ${(0.18 * shadowFade).toFixed(3)})`;
+      : `rgba(90, 178, 240, ${(0.22 * shadowFade).toFixed(3)})`;
     ctx.fill();
     ctx.restore();
   }
@@ -377,7 +379,7 @@ function initCanvasFallback(canvas, isDarkRef, onTickExtra) {
       ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
       ctx.strokeStyle = dark
         ? `rgba(170, 226, 255, ${opacity.toFixed(3)})`
-        : `rgba(14, 56, 86, ${(opacity * 0.85).toFixed(3)})`;
+        : `rgba(86, 182, 245, ${(opacity * 0.9).toFixed(3)})`;
       ctx.lineWidth = 1.8;
       ctx.stroke();
 
@@ -386,7 +388,7 @@ function initCanvasFallback(canvas, isDarkRef, onTickExtra) {
         ctx.arc(rp.x, rp.y, rp.r * 0.72, 0, Math.PI * 2);
         ctx.strokeStyle = dark
           ? `rgba(255, 255, 255, ${(opacity * 0.65).toFixed(3)})`
-          : `rgba(226, 42, 42, ${(opacity * 0.42).toFixed(3)})`;
+          : `rgba(135, 206, 250, ${(opacity * 0.75).toFixed(3)})`;
         ctx.lineWidth = 1.1;
         ctx.stroke();
       }
@@ -527,7 +529,7 @@ const WaterRippleCursor = ({ theme = "light" }) => {
         fishCtx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
         fishCtx.fillStyle = dark
           ? `rgba(180, 232, 255, ${alpha.toFixed(3)})`
-          : `rgba(28, 92, 134, ${(alpha * 0.72).toFixed(3)})`;
+          : `rgba(96, 188, 248, ${(alpha * 0.85).toFixed(3)})`;
         fishCtx.fill();
       }
     };

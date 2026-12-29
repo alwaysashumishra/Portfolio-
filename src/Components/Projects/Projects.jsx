@@ -1,6 +1,14 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowDown, Github, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import Laptop3D from "./Laptop3D";
+import meShopImg from "../../assets/meclothshop.png";
+import vedixImg from "../../assets/vedix.png";
+import kisanImg from "../../assets/Kisan.png";
+import foodImg from "../../assets/food.png";
+import landing1Img from "../../assets/landing1.png";
+import landing2Img from "../../assets/landing2.png";
+import edunetImg from "../../assets/edunet_full.png";
 import "./Projects.css";
 
 // Brand icon helpers for clean pill badges
@@ -79,6 +87,16 @@ const renderTechIcon = (iconName) => {
       return <span className="tech-icon-js">JS</span>;
     case "css":
       return <span className="tech-icon-css">CSS</span>;
+    case "three":
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round">
+          <path d="M12 2L21 7v10l-9 5-9-5V7l9-5z" />
+          <path d="M12 22V12" />
+          <path d="M21 7l-9 5-9-5" />
+        </svg>
+      );
+    case "gsap":
+      return <span className="tech-icon-express" style={{ color: "#0ae448" }}>GS</span>;
     default:
       return (
         <svg width="14" height="14" viewBox="0 0 24 24" fill="#e22a2a">
@@ -91,11 +109,35 @@ const renderTechIcon = (iconName) => {
 const projectsData = [
   {
     id: "01",
+    title: "ME",
+    titleSuffix: ".shop",
+    tagline: "Interactive 3D Fashion & Apparel E-Commerce Store",
+    desc: "ME is a modern clothing e-commerce platform (\"Everyday Style, Just for You\") featuring Men's & Women's zones, category filtering, an interactive Three.js 360° garment viewer, smooth Lenis & GSAP scroll transitions, cart drawer, wishlist, and checkout.",
+    stageImage: meShopImg,
+    live: "https://meclothshop.vercel.app",
+    source: "https://github.com/alwaysashumishra",
+    tech: [
+      { name: "React", icon: "react" },
+      { name: "Three.js", icon: "three" },
+      { name: "GSAP", icon: "gsap" },
+      { name: "Tailwind CSS", icon: "tailwind" },
+      { name: "Vite", icon: "vite" },
+      { name: "React Router", icon: "js" },
+    ],
+    metrics: [
+      { value: "360°", label: "Garment View" },
+      { value: "2 Zones", label: "Men & Women" },
+      { value: "Live", label: "Cart & Wishlist" },
+      { value: "2026", label: "Built In" },
+    ],
+  },
+  {
+    id: "02",
     title: "Vedix",
     titleSuffix: ".Ai",
     tagline: "AI Productivity & Document Intelligence Platform",
     desc: "Vedix.Ai is an all-in-one AI platform that helps users chat with AI, analyze documents, explore live news, and boost productivity with intelligent tools and beautiful modern UI.",
-    stageImage: "/projects/stage_1.png",
+    stageImage: vedixImg,
     live: "http://vercel-one.vercel.app",
     source: "https://github.com/alwaysashumishra/Lexi.Ai--Ai-Driven-Conversational-PLatform-",
     tech: [
@@ -114,12 +156,12 @@ const projectsData = [
     ],
   },
   {
-    id: "02",
+    id: "03",
     title: "Kisan",
     titleSuffix: ".Ai",
     tagline: "Smart Agriculture & Crop Advisory Intelligence",
     desc: "AI-driven agriculture platform empowering farmers with real-time crop disease diagnosis, local weather forecasts, yield estimation, and multilingual community support.",
-    stageImage: "/projects/stage_2.png",
+    stageImage: kisanImg,
     live: "https://kisanai.vercel.app",
     source: "https://github.com/alwaysashumishra/kisan-ai",
     tech: [
@@ -138,12 +180,12 @@ const projectsData = [
     ],
   },
   {
-    id: "03",
+    id: "04",
     title: "Rasoi",
     titleSuffix: ".run",
     tagline: "High-Speed Kitchen Ordering & Menu Flow",
     desc: "A lightning-fast food discovery and digital ordering ecosystem built for gourmet cloud kitchens with real-time cart checkout, table reservation, and live order tracking.",
-    stageImage: "/projects/stage_3.png",
+    stageImage: foodImg,
     live: "https://rasoirun.vercel.app",
     source: "https://github.com/alwaysashumishra/Rasoi.Run",
     tech: [
@@ -162,12 +204,12 @@ const projectsData = [
     ],
   },
   {
-    id: "04",
+    id: "05",
     title: "Premier",
     titleSuffix: ".co",
     tagline: "Fashion, Model & Film Production Agency Showcase",
     desc: "An editorial-grade web experience featuring bespoke micro-interactions, smooth kinetic typography, and fluid portfolio reels crafted for luxury creative talent agencies.",
-    stageImage: "/projects/stage_4.png",
+    stageImage: landing1Img,
     live: "https://premier-theta.vercel.app/",
     source: "https://github.com/alwaysashumishra",
     tech: [
@@ -186,12 +228,12 @@ const projectsData = [
     ],
   },
   {
-    id: "05",
+    id: "06",
     title: "Remon",
     titleSuffix: ".ui",
     tagline: "Monochrome Swiss Startup Conversion Interface",
     desc: "Ultra-refined minimalist SaaS landing page embodying Swiss typography, brutalist geometric layouts, and high-conversion aesthetic tailored for modern tech startups.",
-    stageImage: "/projects/stage_5.png",
+    stageImage: landing2Img,
     live: "https://premier-theta.vercel.app/",
     source: "https://github.com/alwaysashumishra",
     tech: [
@@ -210,12 +252,12 @@ const projectsData = [
     ],
   },
   {
-    id: "06",
+    id: "07",
     title: "Edunet",
     titleSuffix: ".hub",
     tagline: "Student Learning & Campus Resource Network",
     desc: "Comprehensive academic collaboration network connecting university students, verified peer study groups, semester question banks, and mentor workshops.",
-    stageImage: "/projects/stage_6.png",
+    stageImage: edunetImg,
     live: "https://github.com/alwaysashumishra/Edunet",
     source: "https://github.com/alwaysashumishra/Edunet",
     tech: [
@@ -265,7 +307,7 @@ const Projects = () => {
         <div className="proj-top-counter">
           <span>{currentProject.id}</span>
           <span className="proj-counter-dash">—</span>
-          <span>06</span>
+          <span>{String(projectsData.length).padStart(2, "0")}</span>
         </div>
 
         <div className="proj-top-nav">
@@ -386,11 +428,9 @@ const Projects = () => {
                 exit={{ opacity: 0, scale: 1.02 }}
                 transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
               >
-                <img
-                  src={currentProject.stageImage}
-                  alt={`${currentProject.title} 3D Showcase`}
-                  className="proj-stage-img"
-                  draggable={false}
+                <Laptop3D
+                  image={currentProject.stageImage}
+                  alt={`${currentProject.title}${currentProject.titleSuffix} preview`}
                 />
               </motion.div>
             </AnimatePresence>

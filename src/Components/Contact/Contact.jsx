@@ -82,7 +82,7 @@ const Contact = () => {
                 <div className="avail-pulse" />
                 <div className="avail-text">
                   <strong>Available for Hire</strong>
-                  <p>Open for Frontend Developer roles, internships, and project collaborations.</p>
+                  <p>Open for AI-Powered Developer roles, internships, and project collaborations.</p>
                 </div>
               </div>
             </div>

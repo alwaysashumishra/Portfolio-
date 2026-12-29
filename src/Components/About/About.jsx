@@ -25,7 +25,7 @@ const About = () => {
             </h2>
 
             <p className="about-lead">
-              Hi, I&apos;m <strong>Ashutosh Mishra</strong>, a passionate Frontend Developer
+              Hi, I&apos;m <strong>Ashutosh Mishra</strong>, a passionate AI-Powered Developer
               currently pursuing B.Tech in Computer Science (AI & ML) from Galgotias University.
             </p>
 
@@ -120,7 +120,7 @@ const About = () => {
                     className="badge-rotating-text"
                   >
                     <textPath href="#circlePath" startOffset="0%">
-                      • FRONTEND DEVELOPER • UI ENGINEER • ASHUTOSH MISHRA •
+                      • AI-POWERED DEVELOPER • UI ENGINEER • ASHUTOSH MISHRA •
                     </textPath>
                   </text>
                 </svg>

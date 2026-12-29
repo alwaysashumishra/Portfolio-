@@ -103,57 +103,8 @@ const Internship = () => {
   const handleOpenReport = () => setModalMode("report");
   const handleCloseModal = () => setModalMode(null);
 
-  const scrollToSection = (id) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
     <section className="internship-showcase-section" id="internship">
-      {/* Top Section Header Bar */}
-      <div className="intern-top-bar">
-        <div className="intern-top-brand" onClick={() => scrollToSection("home")} role="button" tabIndex={0}>
-          <div className="intern-eclipse-icon">
-            <svg viewBox="0 0 36 36" fill="none">
-              <circle cx="18" cy="18" r="16" stroke="currentColor" strokeWidth="2.2" />
-              <circle cx="19" cy="18" r="11" fill="currentColor" />
-              <path d="M7 18 C7 11.92 11.92 7 18 7" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-            </svg>
-          </div>
-          <span className="intern-top-title">I N T E R N S H I P</span>
-        </div>
-
-        <div className="intern-top-counter">
-          <span>02</span>
-          <span className="intern-counter-dash">——</span>
-          <span>06</span>
-        </div>
-
-        <div className="intern-top-nav-right">
-          <nav className="intern-top-nav">
-            <a href="#home" className="intern-nav-link">Home</a>
-            <a href="#internship" className="intern-nav-link active">Work</a>
-            <a href="#about" className="intern-nav-link">About</a>
-            <a href="#contact" className="intern-nav-link">Contact</a>
-          </nav>
-
-          <button
-            type="button"
-            className="intern-top-cert-pill"
-            onClick={handleOpenCertificate}
-            aria-label="View Internship Certificate"
-          >
-            <div className="cert-pill-icon-wrap">
-              <FileText size={16} />
-            </div>
-            <span className="cert-pill-text">Internship Certificate</span>
-            <div className="cert-pill-arrow">
-              <ArrowRight size={13} />
-            </div>
-          </button>
-        </div>
-      </div>
-
       {/* Main Grid Content */}
       <div className="intern-main-grid">
         {/* Left Dossier Column */}

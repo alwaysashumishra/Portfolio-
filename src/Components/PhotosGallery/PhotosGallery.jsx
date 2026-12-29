@@ -49,7 +49,7 @@ const instagramItems = [
   },
   {
     src: "/photos/ashutosh_1.png",
-    alt: "Ashutosh Mishra - Frontend Engineer",
+    alt: "Ashutosh Mishra - AI-Powered Developer",
     title: "Ashutosh Mishra",
     subtitle: "UI Engineer & Creator",
     objectPosition: "center 20%",
@@ -85,18 +85,33 @@ const PhotosGallery = () => {
           <div className="gallery-insta-link-wrap">
             <p className="gallery-editorial-sub">
               A 3D cylindrical circular reel capturing developer setups, campus moments, and life
-              snapshots from my Instagram.
+              snapshots — follow my professional channel{" "}
+              <strong>@build_byashu</strong> and personal handle{" "}
+              <strong>@alwaysashumishra</strong>.
             </p>
-            <a
-              href="https://www.instagram.com/alwaysashumishra/"
-              target="_blank"
-              rel="noreferrer"
-              className="gallery-insta-btn"
-            >
-              <FaInstagram size={16} />
-              <span>@alwaysashumishra</span>
-              <ArrowUpRight size={14} />
-            </a>
+            <div className="gallery-insta-btns">
+              <a
+                href="https://www.instagram.com/build_byashu/"
+                target="_blank"
+                rel="noreferrer"
+                className="gallery-insta-btn gallery-insta-btn-pro"
+              >
+                <FaInstagram size={16} />
+                <span>@build_byashu</span>
+                <span className="insta-pro-badge">Pro</span>
+                <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://www.instagram.com/alwaysashumishra/"
+                target="_blank"
+                rel="noreferrer"
+                className="gallery-insta-btn"
+              >
+                <FaInstagram size={16} />
+                <span>@alwaysashumishra</span>
+                <ArrowUpRight size={14} />
+              </a>
+            </div>
           </div>
         </div>
 

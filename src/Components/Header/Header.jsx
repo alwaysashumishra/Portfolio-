@@ -115,7 +115,7 @@ const Header = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7 }}
             >
-              FRONTEND DEVELOPER — UI ENGINEER
+              AI-POWERED DEVELOPER — UI ENGINEER
             </motion.p>
 
             <h1 className="hero-editorial-title">

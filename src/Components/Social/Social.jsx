@@ -2,7 +2,7 @@ import React from "react";
 import "./Social.css";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
 
 const socials = [
@@ -27,6 +27,22 @@ const socials = [
     link: "https://www.linkedin.com/in/ashutosh-mishra-am-108880282/",
     icon: <FaLinkedin />,
   },
+  {
+    name: "Instagram",
+    handle: "@build_byashu",
+    tag: "Professional",
+    desc: "Professional dev channel sharing UI builds, web projects, coding reels, and tech craft.",
+    link: "https://www.instagram.com/build_byashu/",
+    icon: <FaInstagram />,
+  },
+  {
+    name: "Instagram",
+    handle: "@alwaysashumishra",
+    tag: "Personal",
+    desc: "Personal life snapshots, campus moments, travel chronicles, and everyday updates.",
+    link: "https://www.instagram.com/alwaysashumishra/",
+    icon: <FaInstagram />,
+  },
 ];
 
 const Social = () => {
@@ -50,7 +66,7 @@ const Social = () => {
         <div className="social-cards-grid">
           {socials.map((item, i) => (
             <motion.div
-              key={item.name}
+              key={`${item.name}-${item.handle}`}
               className="social-editorial-card"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -60,6 +76,7 @@ const Social = () => {
             >
               <div className="card-top-meta">
                 <span className="card-icon">{item.icon}</span>
+                {item.tag && <span className="card-tag">{item.tag}</span>}
               </div>
 
               <div className="card-body-meta">
